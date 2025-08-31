@@ -10,9 +10,7 @@ function textNodesUnder(el, wordToHigligt = "") {
   while (walker.nextNode()) {
     const textNode = walker.currentNode;
     const textContent = textNode.wholeText;
-
-    console.log(textContent);
-    const startIndex = textContent.indexOf(wordToHigligt);
+    const startIndex = textContent.toLowerCase().indexOf(wordToHigligt);
     const endIndex = startIndex + wordToHigligt.length;
 
     if (startIndex === -1) {

@@ -69,9 +69,12 @@ document.getElementById("addWordBtn").addEventListener("click", function () {
 document.getElementById("listWordsBtn").addEventListener("click", function () {
   let wordList = document.getElementById("wordList");
   wordList.innerHTML = "";
-  for (let [key, value] of Object.entries(localStorage)) {
+  for (let [word, meaning] of Object.entries(
+    JSON.parse(localStorage.getItem("my-dictionary")),
+  )) {
     let listItem = document.createElement("li");
-    listItem.textContent = `${key}: ${value}`;
+    listItem.setAttribute("data-word", word);
+    listItem.textContent = `${word}: ${meaning}`;
     wordList.appendChild(listItem);
   }
 });
