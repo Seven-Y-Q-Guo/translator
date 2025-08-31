@@ -1,0 +1,6 @@
+::highlight(our-highlight) {
+    color: red;
+    text-shadow:
+        0 0 5px white,
+        0 0 10px red;
+}

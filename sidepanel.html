@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Dictionary App</title>
+        <link rel="stylesheet" href="./sidepanel.css" />
+    </head>
+    <body>
+        <h1>My Dictionary App</h1>
+        <div class="input-container">
+            <label for="newWord">New Word:</label>
+            <input
+                type="text"
+                id="newWord"
+                name="newWord"
+                class="fancy-input"
+            />
+        </div>
+        <div class="input-container">
+            <label for="meaning">Meaning:</label>
+            <input
+                type="text"
+                id="meaning"
+                name="meaning"
+                class="fancy-input"
+            />
+        </div>
+        <div class="button-container">
+            <button id="addWordBtn" class="fancy-button">
+                Add/Update Word
+            </button>
+            <button id="listWordsBtn" class="fancy-button">List Words</button>
+        </div>
+        <ul id="wordList"></ul>
+        <script src="./sidepanel.js"></script>
+    </body>
+</html>
